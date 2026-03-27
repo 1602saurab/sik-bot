@@ -1,0 +1,7 @@
+2 python --version
+
+   3 uv init .
+   4 uv venv
+   5 .venv\Scripts\activate
+   6 uv add -r requirements.txt
+   7 streamlit run app.py
